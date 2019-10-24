@@ -5,7 +5,7 @@
 * [用法](https://github.com/huiyadanli/RevokeMsgPatcher/wiki#%E7%94%A8%E6%B3%95)
 * [卸载](https://github.com/huiyadanli/RevokeMsgPatcher/wiki#%E5%8D%B8%E8%BD%BD)
 
-### [支持版本](https://github.com/huiyadanli/RevokeMsgPatcher/wiki/%E7%89%88%E6%9C%AC%E6%94%AF%E6%8C%81)
+### [版本支持](https://github.com/huiyadanli/RevokeMsgPatcher/wiki/%E7%89%88%E6%9C%AC%E6%94%AF%E6%8C%81)
 
 ### [常见问题](https://github.com/huiyadanli/RevokeMsgPatcher/wiki#%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 
