@@ -10,7 +10,7 @@
 ### [常见问题](https://github.com/huiyadanli/RevokeMsgPatcher/wiki#%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 
 ### [原理](https://github.com/huiyadanli/RevokeMsgPatcher/wiki#%E5%8E%9F%E7%90%86)
-* [微信](https://github.com/huiyadanli/RevokeMsgPatcher)
+* [微信](https://github.com/huiyadanli/RevokeMsgPatcher/wiki/%E5%BE%AE%E4%BF%A1%E9%98%B2%E6%92%A4%E5%9B%9E%E4%B8%8E%E5%A4%9A%E5%BC%80%E6%95%99%E7%A8%8B)
 * [QQ](https://github.com/huiyadanli/RevokeMsgPatcher)
 * [TIM](https://github.com/huiyadanli/RevokeMsgPatcher)
 
