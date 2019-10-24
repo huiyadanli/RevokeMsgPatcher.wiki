@@ -1,12 +1,10 @@
-Welcome to the RevokeMsgPatcher wiki!
-
 🚧建设中...ヾ(･ω･`｡)
 
 ## 介绍
 
 适用于 Windows 下 PC 版微信/QQ/TIM的防撤回补丁。
 
-<img width="180px" src="https://raw.githubusercontent.com/huiyadanli/RevokeMsgPatcher/master/Images/revoke.jpg"/>
+实际效果：对方撤回消息后，你的聊天界面不会有任何变化，你仍旧能看到对方撤回的消息。
 
 ## 使用说明
 
@@ -30,11 +28,26 @@ Welcome to the RevokeMsgPatcher wiki!
 
 纯绿色程序，直接删除相关文件即可。
 
+## 常见问题
+
+1. 防撤回时，360/杀毒软件 弹出警告怎么回事？
+    * 由于修改了微信的 `WeChatWin.dll` 文件、QQ/TIM的 `IM.dll` 文件，杀毒软件可能会弹出警告，放行即可。
+
+2. 点击防撤回后出现提示：“文件 xxxx 正由另一进程使用，因此该进程无法访问此文件。” 或者 “The process cannot access the file 'xxx' because it is being used by another process.”
+    * 请先关闭微信/QQ/TIM，再进行防撤回。
+
+3. 为什么明明程序支持这个版本，点击防撤回的时候却提示版本不支持。
+    * 程序自带的补丁信息并不是最新的，需要动态从网上获取最新补丁信息。请耐心等待右下角获取补丁信息的提示变成“获取成功”，点击这行字可以查看当前支持防撤回的版本信息，如果其中显示支持你当前需要防撤回的版本。可以[提Issue](https://github.com/huiyadanli/RevokeMsgPatcher/issues)给我
+
+4. 能否添加防撤回提示？
+    * 由于本程序只提供编辑二进制文件的功能，所以无法支持防撤回提示等更多扩展功能。
+
+
 ## 原理
 
 程序的实现非常简单，本质就是一个十六进制编辑器，可以对指定文件指定位置的字节进行编辑，把原先需要人工操作的地方自动化。
 
-具体微信/QQ/TIM的防撤回原理于方法：
+具体微信/QQ/TIM的防撤回原理与方法：
 
 [📗微信](https://raw.githubusercontent.com/huiyadanli/RevokeMsgPatcher/master/Images/screenshot.png)
 [📕QQ](https://raw.githubusercontent.com/huiyadanli/RevokeMsgPatcher/master/Images/screenshot.png)
