@@ -28,6 +28,9 @@
 
 纯绿色程序，直接删除相关文件即可。
 
+## 版本支持
+[点此查看](https://github.com/huiyadanli/RevokeMsgPatcher/wiki/%E7%89%88%E6%9C%AC%E6%94%AF%E6%8C%81)
+
 ## 常见问题
 
 1. 防撤回时，360/杀毒软件 弹出警告怎么回事？
