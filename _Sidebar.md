@@ -16,4 +16,4 @@
 * [提供版本](https://github.com/huiyadanli/PasteEx/wiki#todo)
 * [参与逆向](https://github.com/huiyadanli/PasteEx/wiki#how-to-translate)
 
-### [版权许可](https://github.com/huiyadanli/RevokeMsgPatcher/wiki#%E7%89%88%E6%9D%83%E8%AE%B8%E5%8F%AF)
+### [免责声明](https://github.com/huiyadanli/RevokeMsgPatcher/wiki#%E5%85%8D%E8%B4%A3%E7%94%B3%E6%98%8E)
