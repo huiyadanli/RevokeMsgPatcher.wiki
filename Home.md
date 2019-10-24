@@ -6,9 +6,9 @@
 
 实际效果：对方撤回消息后，你的聊天界面不会有任何变化，你仍旧能看到对方撤回的消息。
 
-## 使用说明
-
 ![Screenshot](https://raw.githubusercontent.com/huiyadanli/RevokeMsgPatcher/master/Images/screenshot.png)
+
+## 使用说明
 
 ### 环境
 * Windows 7 或更高版本。
