@@ -11,8 +11,8 @@
 
 ### [原理](https://github.com/huiyadanli/RevokeMsgPatcher/wiki#%E5%8E%9F%E7%90%86)
 * [微信](https://github.com/huiyadanli/RevokeMsgPatcher/wiki/%E5%BE%AE%E4%BF%A1%E9%98%B2%E6%92%A4%E5%9B%9E%E4%B8%8E%E5%A4%9A%E5%BC%80%E6%95%99%E7%A8%8B)
-* [QQ](https://github.com/huiyadanli/RevokeMsgPatcher)
-* [TIM](https://github.com/huiyadanli/RevokeMsgPatcher)
+* [QQ](https://github.com/huiyadanli/RevokeMsgPatcher/wiki/QQ%E6%88%96TIM%E9%98%B2%E6%92%A4%E5%9B%9E%E6%95%99%E7%A8%8B)
+* [TIM](https://github.com/huiyadanli/RevokeMsgPatcher/wiki/QQ%E6%88%96TIM%E9%98%B2%E6%92%A4%E5%9B%9E%E6%95%99%E7%A8%8B)
 
 ### [参与&贡献](https://github.com/huiyadanli/RevokeMsgPatcher/wiki#%E5%8F%82%E4%B8%8E%E8%B4%A1%E7%8C%AE)
 * [提供版本](https://github.com/huiyadanli/RevokeMsgPatcher)
