@@ -3,7 +3,7 @@
 本文以QQ为例，TIM操作步骤无区别。
 
 ## 工具
-* [x64dbg](https://down.52pojie.cn/Tools/Debuggers/x64dbg_2019_07_02.zip)
+* [x32dbg](https://down.52pojie.cn/Tools/Debuggers/x64dbg_2019_07_02.zip)
 * 一定的计算机相关知识
 
 ## 信息
