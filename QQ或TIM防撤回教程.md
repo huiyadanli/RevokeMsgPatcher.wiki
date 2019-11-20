@@ -39,7 +39,7 @@
 
 ## 群聊防撤回
 
-8. 搜索关键词 `bytes_userdef `，然后双击**第三个/第四个** `"bytes_userdef"` 进入，**测试两个都改才有效，此处以第三个为例**
+8. 搜索关键词 `bytes_userdef`，然后双击**第三个/第四个** `"bytes_userdef"` 进入，**测试两个都改才有效，此处以第三个为例**
 ![](https://github.com/huiyadanli/RevokeMsgPatcher/blob/master/Images/wiki/qq/9.png)
 
 9. 需要进行修改的是**当前行**： `push xxx` ，和上面一样，目标是让其 `jmp` 到下面的 `test eax,eax` 的地址，此处地址为 `0x5D8F73E9`
