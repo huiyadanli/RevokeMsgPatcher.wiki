@@ -2,7 +2,9 @@
 
 适用于 Windows 下 PC 版微信/QQ/TIM的防撤回补丁。
 
-实际效果：对方撤回消息后，你的聊天界面不会有任何变化，你仍旧能看到对方撤回的消息。
+微信 实际效果：对方撤回消息后，将在当前聊天记录**最下方**显示“xxxx 撤回了一条消息”（正常情况下是显示在撤回的那条消息下方的），但是实际消息仍旧存在。
+
+QQ/TIM 实际效果：对方撤回消息后，你的聊天界面不会有任何变化（无撤回提示），你仍旧能看到对方撤回的消息。
 
 ![Screenshot](https://raw.githubusercontent.com/huiyadanli/RevokeMsgPatcher/master/Images/screenshot.png)
 
