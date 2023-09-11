@@ -13,7 +13,7 @@
 * 群聊撤回相关的关键词 `bytes_userdef`
 
 ## 调试
-1. 打开 x64dbg ，点击 文件 -> 附加
+1. 打开 x32dbg ，点击 文件 -> 附加
 ![点击 文件 -> 附加](https://github.com/huiyadanli/RevokeMsgPatcher/blob/master/Images/wiki/qq/1.png)
 
 2. 附加QQ的进程
